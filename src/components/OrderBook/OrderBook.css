@@ -1,0 +1,85 @@
+.orderbook {
+  background: #1e1e2e;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 380px;
+}
+
+.orderbook-header h3 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.orderbook-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #666;
+}
+
+.orderbook-content {
+  display: flex;
+  gap: 8px;
+}
+
+.orderbook-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.column-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  color: #666;
+  border-bottom: 1px solid #2e2e3e;
+}
+
+.column-header span {
+  text-align: right;
+}
+
+.column-header span:first-child {
+  text-align: left;
+}
+
+.asks-list,
+.bids-list {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 300px;
+}
+
+.orderbook-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  position: relative;
+}
+
+.orderbook-row.bid .price {
+  color: #00c853;
+}
+
+.orderbook-row.ask .price {
+  color: #ff1744;
+}
+
+.orderbook-row .qty,
+.orderbook-row .total {
+  text-align: right;
+  color: #a0a0b0;
+}
+
+.depth-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+}

@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  background: #121218;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.app-header {
+  background: #1e1e2e;
+  padding: 16px 24px;
+  border-bottom: 1px solid #2e2e3e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.app-header .status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.app-header .status.connected {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.app-header .status.connecting,
+.app-header .status.reconnecting {
+  background: #fff3e0;
+  color: #ef6c00;
+}
+
+.app-header .status.disconnected,
+.app-header .status.error {
+  background: #ffebee;
+  color: #c62828;
+}
+
+main {
+  padding: 24px;
+}
+
+.price-section {
+  margin-bottom: 24px;
+}
+
+.symbol-selector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.symbol-selector label {
+  font-size: 0.875rem;
+  color: #a0a0b0;
+}
+
+.symbol-selector select {
+  background: #1e1e2e;
+  color: #ffffff;
+  border: 1px solid #2e2e3e;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.symbol-selector select:hover {
+  border-color: #3e3e4e;
+}
+
+.market-data {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.chart-section {
+  margin-bottom: 16px;
+}
+
+.portfolio-section {
+  margin-top: 16px;
+}
+
+@media (max-width: 1024px) {
+  .market-data {
+    grid-template-columns: 1fr;
+  }
+}

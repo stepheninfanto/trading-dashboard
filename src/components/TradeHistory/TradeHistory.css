@@ -1,0 +1,67 @@
+.trade-history {
+  background: #1e1e2e;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 380px;
+}
+
+.trade-header h3 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.trade-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #666;
+}
+
+.trade-column-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  color: #666;
+  border-bottom: 1px solid #2e2e3e;
+}
+
+.trade-column-header span:first-child {
+  text-align: left;
+}
+
+.trade-column-header span:not(:first-child) {
+  text-align: right;
+}
+
+.trades-list {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 320px;
+}
+
+.trade-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+}
+
+.trade-row.buy .price {
+  color: #00c853;
+}
+
+.trade-row.sell .price {
+  color: #ff1744;
+}
+
+.trade-row .qty {
+  text-align: right;
+  color: #a0a0b0;
+}
+
+.trade-row .time {
+  color: #a0a0b0;
+}
